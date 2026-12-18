@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:24:36.136Z",
+  "generatedAt": "2026-12-18T20:40:54.776Z",
   "overrides": [
     {
       "id": "auto-token-bank-gpt-gpt--free-10",
@@ -597,22 +597,22 @@
       "status": "active"
     },
     {
-      "id": "auto-maoai-gemini-gemini官key-gemini官key",
+      "id": "auto-maoai-gemini-gemini-ultra--酒馆-gemini-ultra--酒馆",
       "stationId": "maoai",
       "model": "Gemini",
-      "channel": "gemini官key",
-      "multiplier": 1.5,
+      "channel": "gemini-ultra-(酒馆)",
+      "multiplier": 0.4,
       "source": "https://api.maoapi.org/api/pricing",
       "measuredAt": "2026-12-19",
       "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
       "status": "active"
     },
     {
-      "id": "auto-maoai-gemini-gemini-ultra--酒馆-gemini-ultra--酒馆",
+      "id": "auto-maoai-gemini-gemini官key-gemini官key",
       "stationId": "maoai",
       "model": "Gemini",
-      "channel": "gemini-ultra-(酒馆)",
-      "multiplier": 0.4,
+      "channel": "gemini官key",
+      "multiplier": 1.5,
       "source": "https://api.maoapi.org/api/pricing",
       "measuredAt": "2026-12-19",
       "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
