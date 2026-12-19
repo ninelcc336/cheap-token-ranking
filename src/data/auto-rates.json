@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:19:46.662Z",
+  "generatedAt": "2026-12-19T15:58:36.178Z",
   "overrides": [
     {
       "id": "auto-token-bank-gpt-gpt--free-10",
@@ -465,33 +465,22 @@
       "status": "active"
     },
     {
-      "id": "auto-maoai-gemini-gemini-anti-ultra-gemini-anti-ultra",
+      "id": "auto-maoai-claude-claude-kiro-claude-kiro",
       "stationId": "maoai",
-      "model": "Gemini",
-      "channel": "gemini-anti-ultra",
-      "multiplier": 0.6,
+      "model": "Claude",
+      "channel": "claude kiro",
+      "multiplier": 0.1,
       "source": "https://api.maoapi.org/api/pricing",
       "measuredAt": "2026-12-19",
       "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
       "status": "active"
     },
     {
-      "id": "auto-maoai-gemini-gemini-ultra--酒馆-gemini-ultra--酒馆",
+      "id": "auto-maoai-claude-claude-kiro2-claude-kiro2",
       "stationId": "maoai",
-      "model": "Gemini",
-      "channel": "gemini-ultra-(酒馆)",
-      "multiplier": 0.4,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-19",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-gemini-gemini官key-gemini官key",
-      "stationId": "maoai",
-      "model": "Gemini",
-      "channel": "gemini官key",
-      "multiplier": 1.5,
+      "model": "Claude",
+      "channel": "claude kiro2",
+      "multiplier": 0.45,
       "source": "https://api.maoapi.org/api/pricing",
       "measuredAt": "2026-12-19",
       "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
@@ -575,22 +564,11 @@
       "status": "active"
     },
     {
-      "id": "auto-maoai-claude-claude-kiro-claude-kiro",
+      "id": "auto-maoai-claude-claude-aws-claude-aws",
       "stationId": "maoai",
       "model": "Claude",
-      "channel": "claude kiro",
-      "multiplier": 0.1,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-19",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-claude-claude-kiro2-claude-kiro2",
-      "stationId": "maoai",
-      "model": "Claude",
-      "channel": "claude kiro2",
-      "multiplier": 0.45,
+      "channel": "claude aws",
+      "multiplier": 0.75,
       "source": "https://api.maoapi.org/api/pricing",
       "measuredAt": "2026-12-19",
       "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
@@ -602,17 +580,6 @@
       "model": "Claude",
       "channel": "claude kiro3",
       "multiplier": 0.55,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-19",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-claude-claude-aws-claude-aws",
-      "stationId": "maoai",
-      "model": "Claude",
-      "channel": "claude aws",
-      "multiplier": 0.75,
       "source": "https://api.maoapi.org/api/pricing",
       "measuredAt": "2026-12-19",
       "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
@@ -635,6 +602,39 @@
       "model": "Grok",
       "channel": "grok稳定",
       "multiplier": 0.2,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-19",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-gemini-gemini-anti-ultra-gemini-anti-ultra",
+      "stationId": "maoai",
+      "model": "Gemini",
+      "channel": "gemini-anti-ultra",
+      "multiplier": 0.6,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-19",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-gemini-gemini官key-gemini官key",
+      "stationId": "maoai",
+      "model": "Gemini",
+      "channel": "gemini官key",
+      "multiplier": 1.5,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-19",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-gemini-gemini-ultra--酒馆-gemini-ultra--酒馆",
+      "stationId": "maoai",
+      "model": "Gemini",
+      "channel": "gemini-ultra-(酒馆)",
+      "multiplier": 0.4,
       "source": "https://api.maoapi.org/api/pricing",
       "measuredAt": "2026-12-19",
       "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
