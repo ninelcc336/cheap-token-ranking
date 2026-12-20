@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T07:27:43.063Z",
+  "generatedAt": "2026-12-20T13:38:46.249Z",
   "overrides": [
     {
       "id": "auto-token-bank-gpt-gpt--free-10",
@@ -443,6 +443,83 @@
       "status": "active"
     },
     {
+      "id": "auto-maoai-gpt-openai稳定通道-openai稳定通道",
+      "stationId": "maoai",
+      "model": "GPT",
+      "channel": "OpenAI稳定通道",
+      "multiplier": 0.15,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-20",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-gpt-openai高速独立通道-openai高速独立通道",
+      "stationId": "maoai",
+      "model": "GPT",
+      "channel": "OpenAI高速独立通道",
+      "multiplier": 0.32,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-20",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-gpt-svip-svip",
+      "stationId": "maoai",
+      "model": "GPT",
+      "channel": "SVIP",
+      "multiplier": 1,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-20",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-gpt-vip-vip",
+      "stationId": "maoai",
+      "model": "GPT",
+      "channel": "VIP",
+      "multiplier": 1,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-20",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-gpt-gpt专属福利组-gpt专属福利组",
+      "stationId": "maoai",
+      "model": "GPT",
+      "channel": "gpt专属福利组",
+      "multiplier": 0.08,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-20",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-gpt-gpt官key-gpt官key",
+      "stationId": "maoai",
+      "model": "GPT",
+      "channel": "gpt官key",
+      "multiplier": 0.45,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-20",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-gpt-pro特价号池-pro特价号池",
+      "stationId": "maoai",
+      "model": "GPT",
+      "channel": "pro特价号池",
+      "multiplier": 0.24,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-20",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
       "id": "auto-maoai-claude-ccmax-2-ccmax-2",
       "stationId": "maoai",
       "model": "Claude",
@@ -509,17 +586,6 @@
       "status": "active"
     },
     {
-      "id": "auto-maoai-gemini-gemini-anti-ultra-gemini-anti-ultra",
-      "stationId": "maoai",
-      "model": "Gemini",
-      "channel": "gemini-anti-ultra",
-      "multiplier": 0.6,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-20",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
       "id": "auto-maoai-grok-grok-grok",
       "stationId": "maoai",
       "model": "Grok",
@@ -542,77 +608,11 @@
       "status": "active"
     },
     {
-      "id": "auto-maoai-gemini-gemini官key-gemini官key",
+      "id": "auto-maoai-gemini-gemini-anti-ultra-gemini-anti-ultra",
       "stationId": "maoai",
       "model": "Gemini",
-      "channel": "gemini官key",
-      "multiplier": 1.5,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-20",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-gpt-openai稳定通道-openai稳定通道",
-      "stationId": "maoai",
-      "model": "GPT",
-      "channel": "OpenAI稳定通道",
-      "multiplier": 0.15,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-20",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-gpt-openai高速独立通道-openai高速独立通道",
-      "stationId": "maoai",
-      "model": "GPT",
-      "channel": "OpenAI高速独立通道",
-      "multiplier": 0.32,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-20",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-gpt-svip-svip",
-      "stationId": "maoai",
-      "model": "GPT",
-      "channel": "SVIP",
-      "multiplier": 1,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-20",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-gpt-vip-vip",
-      "stationId": "maoai",
-      "model": "GPT",
-      "channel": "VIP",
-      "multiplier": 1,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-20",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-gpt-gpt官key-gpt官key",
-      "stationId": "maoai",
-      "model": "GPT",
-      "channel": "gpt官key",
-      "multiplier": 0.45,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-20",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-gpt-pro特价号池-pro特价号池",
-      "stationId": "maoai",
-      "model": "GPT",
-      "channel": "pro特价号池",
-      "multiplier": 0.24,
+      "channel": "gemini-anti-ultra",
+      "multiplier": 0.6,
       "source": "https://api.maoapi.org/api/pricing",
       "measuredAt": "2026-12-20",
       "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
@@ -630,11 +630,11 @@
       "status": "active"
     },
     {
-      "id": "auto-maoai-gpt-gpt专属福利组-gpt专属福利组",
+      "id": "auto-maoai-gemini-gemini官key-gemini官key",
       "stationId": "maoai",
-      "model": "GPT",
-      "channel": "gpt专属福利组",
-      "multiplier": 0.08,
+      "model": "Gemini",
+      "channel": "gemini官key",
+      "multiplier": 1.5,
       "source": "https://api.maoapi.org/api/pricing",
       "measuredAt": "2026-12-20",
       "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
