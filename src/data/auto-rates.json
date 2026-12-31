@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T00:47:45.948Z",
+  "generatedAt": "2026-12-31T07:36:22.565Z",
   "overrides": [
     {
       "id": "auto-token-bank-gpt-gpt--free-10",
@@ -520,39 +520,6 @@
       "status": "active"
     },
     {
-      "id": "auto-maoai-gemini-gemini企业-gemini企业",
-      "stationId": "maoai",
-      "model": "Gemini",
-      "channel": "gemini企业",
-      "multiplier": 1.2,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-31",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-grok-grok-grok",
-      "stationId": "maoai",
-      "model": "Grok",
-      "channel": "grok",
-      "multiplier": 0.12,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-31",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
-      "id": "auto-maoai-grok-grok稳定-grok稳定",
-      "stationId": "maoai",
-      "model": "Grok",
-      "channel": "grok稳定",
-      "multiplier": 0.2,
-      "source": "https://api.maoapi.org/api/pricing",
-      "measuredAt": "2026-12-31",
-      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
-      "status": "active"
-    },
-    {
       "id": "auto-maoai-gpt-openai稳定通道-openai稳定通道",
       "stationId": "maoai",
       "model": "GPT",
@@ -624,6 +591,39 @@
       "model": "GPT",
       "channel": "pro特价号池",
       "multiplier": 0.24,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-31",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-gemini-gemini企业-gemini企业",
+      "stationId": "maoai",
+      "model": "Gemini",
+      "channel": "gemini企业",
+      "multiplier": 1.2,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-31",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-grok-grok-grok",
+      "stationId": "maoai",
+      "model": "Grok",
+      "channel": "grok",
+      "multiplier": 0.12,
+      "source": "https://api.maoapi.org/api/pricing",
+      "measuredAt": "2026-12-31",
+      "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
+      "status": "active"
+    },
+    {
+      "id": "auto-maoai-grok-grok稳定-grok稳定",
+      "stationId": "maoai",
+      "model": "Grok",
+      "channel": "grok稳定",
+      "multiplier": 0.2,
       "source": "https://api.maoapi.org/api/pricing",
       "measuredAt": "2026-12-31",
       "notes": "通过官网接口自动读取；充值金额和美元面值仍由人工维护。",
